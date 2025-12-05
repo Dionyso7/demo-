@@ -5940,7 +5940,7 @@ h3 {
 }
 .flowzai-navigation-wrap {
 
-    display: none;
+    display: none !important;
   
 }
 .navigation-content-wrap {
